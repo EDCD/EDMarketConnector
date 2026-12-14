@@ -795,7 +795,7 @@ def journal_entry(  # noqa: C901, CCR001
                         'shipType': x['ShipType'],
                         'shipGameID': x['ShipID'],
                         'shipName': x.get('Name'),
-                        'isHot': x['Hot'],
+                        'isHot': x.get('Hot', False),
                         'starsystemName': entry['StarSystem'],
                         'stationName': entry['StationName'],
                         'marketID': entry['MarketID'],
@@ -807,7 +807,7 @@ def journal_entry(  # noqa: C901, CCR001
                         'shipType': x['ShipType'],
                         'shipGameID': x['ShipID'],
                         'shipName': x.get('Name'),
-                        'isHot': x['Hot'],
+                        'isHot': x.get('Hot', False),
                         'starsystemName': x.get('StarSystem'),  # Not present for ships in transit
                         'marketID': x.get('ShipMarketID'),  # "
                     }
@@ -867,7 +867,7 @@ def journal_entry(  # noqa: C901, CCR001
                 module: dict[str, Any] = {
                     'itemName': item['Name'],
                     'itemValue': item['BuyPrice'],
-                    'isHot': item['Hot'],
+                    'isHot': item.get('Hot', False),
                 }
 
                 # Location can be absent if in transit
