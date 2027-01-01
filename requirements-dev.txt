@@ -22,7 +22,7 @@ types-setuptools==84.0.0.20260812
 autopep8==2.3.2
 
 # Git pre-commit checking
-pre-commit==4.6.1
+pre-commit==4.7.0
 
 # HTML changelogs
 mistune==3.4.0
